@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "209170782690",
+    "project_id": "kuwait-explorer-2024",
+    "storage_bucket": "kuwait-explorer-2024.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209170782690:android:cf8fb5959505a4b758c1bb",
+        "android_client_info": {
+          "package_name": "telecode.kuwaitExplorer.explorer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqA85NFkCSqfaYqfMWSrczN7La9AQEwGw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209170782690:android:b9d7275c24bbe4e558c1bb",
+        "android_client_info": {
+          "package_name": "kuwait_explorer.telecode.tech"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqA85NFkCSqfaYqfMWSrczN7La9AQEwGw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
